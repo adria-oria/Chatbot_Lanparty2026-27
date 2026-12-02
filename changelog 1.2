@@ -1,0 +1,47 @@
+# Registre de Canvis (Changelog)
+
+Tots els canvis notables d'aquest projecte seran documentats en aquest fitxer.
+
+El format està basat en [Keep a Changelog](https://keepachangelog.com/ca-ES/1.1.0/),
+i aquest projecte s'adhereix al sistema de [Versionat Semàntic](https://semver.org/lang/es/).
+
+---
+
+## [2.0.0] - 2026-12-02
+
+### Afegit
+- **Informació oficial de la LAN Party Castellbisbal:** S'han incorporat les dades reals extretes del lloc web de l'esdeveniment (80 places totals, cost d'entrada de 5 €, xarxa local d'1 Gbps i les 8 normes oficials).
+- **Dates i horaris oficials:** S'ha establert el calendari oficial des del **divendres 9 d'abril de 2027 a les 17:00 h** fins al **diumenge 11 d'abril de 2027 a les 17:00 h**, incloent-hi el programa d'activitats del primer dia (acreditació, muntatge, presentació, sopar i joc lliure nocturn).
+- **Detalls dels tornejos:** S'ha afegit la categoria `tornejos` amb les dades de *Rocket League* (2vs2), *Fortnite* (Duos) i *Valorant* (5vs5).
+- **Flux de conversa interactiu:**
+  - El bot demana el nom de l'usuari a l'inici per oferir una atenció personalitzada.
+  - S'ha creat la funció `gestionar_interaccio_extra()` per fer preguntes de seguiment específiques segons el tema consultat (`tornejos`, `inscripcio` i `horari`).
+  - S'ha afegit la comanda `ajuda` per tornar a visualitzar el menú de temes en qualsevol moment.
+
+### Modificat
+- **Normalització de text millorada:** S'ha implementat l'eliminació automàtica d'accents oberts i tancats a les entrades de l'usuari per facilitar la detecció de paraules clau (`inscripcio`, `adeu`, etc.).
+- **Reestructuració de categories:** S'han actualitzat els temes disponibles a: `general`, `inscripcio`, `horari`, `tornejos`, `xarxa` i `normativa`.
+
+---
+
+## [1.2.0] - 2026-12-02
+
+### Modificat
+- **Optimització i concisió de respostes:** S'han escurçat tots els missatges del bot per oferir informació directa, breu i fàcil de llegir mantenint el tractament formal de «vostè».
+- **Delimitació estricta de l'àmbit:** S'ha centrat la base de dades exclusivament en els cinc pilars essencials de la LAN Party (`horari`, `connexió`, `inscripció`, `alimentació` i `normativa`).
+- **Separació modular millorada:** S'ha refinat l'aïllament de les funcions (`carregar_base_de_dades`, `mostrar_ajuda_disponible`, `processar_resposta` i `executar_chatbot`) per a una presentació més neta i entenedora.
+- **Menú d'ajuda simplificat:** S'ha reduït el llistat inicial de temes a vinyetes breus per agilitzar la consulta a la terminal.
+
+### Eliminat
+- S'ha eliminat la categoria redundant `wifi` per unificar les consultes de xarxa sota el concepte principal de `connexió` per cable.
+
+---
+
+## [1.1.0] - 2026-06-05
+
+### Afegit
+- **Estructura modular:** S'ha refactoritzat el codi font separant les responsabilitats en funcions independents (`carregar_base_de_dades`, `mostrar_ajuda_disponible`, `processar_resposta` i `executar_chatbot`).
+- **Control d'errors robust:** 
+  - S'ha implementat una validació per evitar l'enviament de línies buides o espais en blanc.
+  - S'ha afegit un bloc de gestió d'excepcions (`try-except`) per capturar interrupcions inesperades de l'usuari (`KeyboardInterrupt` amb `Ctrl + C`).
+- **Documentació tècnica:** S'han afegit docstrings a cadascuna de les funcions per facilitar-ne la
