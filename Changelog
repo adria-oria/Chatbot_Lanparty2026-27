@@ -1,0 +1,21 @@
+🔄 Canvis d'Arquitectura i Interfície
+
+    Migració a aplicació de consola (CLI): S'ha substituït la interfície gràfica web (HTML/CSS/JS) per un programa executable directament en terminal de Python mitjançant input() i print().
+
+    Accés personalitzat: S'ha afegit una pantalla inicial que demana el nom de l'usuari per dirigir-s'hi de manera personalitzada durant tota la sessió.
+
+    Idioma únic: S'ha simplificat el sistema passant de multiidioma (CA/ES/EN) a una versió exclusiva en català formal (tractament de vostè).
+
+✨ Noves Funcionalitats
+
+    Sub-interaccions dinàmiques (gestionar_interaccio_extra): El bot ara fa preguntes de seguiment específiques segons el tema consultat:
+
+        Tornejos: Detalla el format, els equips i el sistema de puntuació de Rocket League, Fortnite o Valorant.
+
+        Inscripció: Permet consultar què cal portar el dia de l'acreditació (5 € en efectiu i equip propi).
+
+        Horari: Afegeix informació sobre el menú del sopar comunitari del primer dia (pizza a les 21:00 h).
+
+    Normalització de text: S'ha incorporat neteja automàtica de majúscules, espais i accents (ó, à, è, é, í) per millorar el reconeixement de paraules clau.
+
+    Comandes de control: S'han implementat les paraules clau ajuda (per tornar a llistar els temes disponibles) i sortir / adeu / finalitzar (per tancar el programa de manera ordenada).
